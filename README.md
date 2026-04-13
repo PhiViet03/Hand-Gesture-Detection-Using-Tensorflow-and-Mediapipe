@@ -38,12 +38,13 @@ Every single prediction was correct across all three gestures.
 ---
 
 ## Project Structure
+```
 ├── gesture_recognition.ipynb  # Full training pipeline
 ├── HandDetectionCamera.py     # Live webcam demo
 ├── landmarks.csv              # Extracted landmark features
 ├── confusion_matrix.png       # Model evaluation
 └── training_curves.png        # Loss and accuracy over epochs
-
+```
 ---
 
 ## Run the live demo
